@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "prettier": "prettier --write ./src"
+    "prettier": "prettier --write ./src",
+    "mock": "ts-node src/scripts/create-web3-posts.ts"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.4",
@@ -24,7 +25,9 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "dotenv": "^17.2.3",
     "tailwindcss": "^4",
+    "ts-node": "^10.9.2",
     "typescript": "^5"
   }
 }
